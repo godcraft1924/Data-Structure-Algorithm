@@ -553,4 +553,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/godcraft1924/Data-Structure-Algorithm/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+## Quicksort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/godcraft1924/Data-Structure-Algorithm/tree/master/0075-sort-colors) |
+## Bubble Sort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/godcraft1924/Data-Structure-Algorithm/tree/master/0075-sort-colors) |
 <!---LeetCode Topics End-->
