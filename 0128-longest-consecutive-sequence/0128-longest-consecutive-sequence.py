@@ -3,8 +3,10 @@ class Solution:
         sett= set(nums)
         maxi = 0
         for i in sett: 
+            if i -1 in sett :
+                continue
             count = 1
-            while i-1 not in sett and  i+ count in sett :
+            while  i+ count in sett :
                 count +=1 
             maxi = max(count,maxi )
         return maxi
