@@ -18,6 +18,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0219-contains-duplicate-ii](https://github.com/godcraft1924/Data-Structure-Algorithm/tree/master/0219-contains-duplicate-ii) |
 | [0242-valid-anagram](https://github.com/godcraft1924/Data-Structure-Algorithm/tree/master/0242-valid-anagram) |
 | [0387-first-unique-character-in-a-string](https://github.com/godcraft1924/Data-Structure-Algorithm/tree/master/0387-first-unique-character-in-a-string) |
+| [0389-find-the-difference](https://github.com/godcraft1924/Data-Structure-Algorithm/tree/master/0389-find-the-difference) |
 | [1357-apply-discount-every-n-orders](https://github.com/godcraft1924/Data-Structure-Algorithm/tree/master/1357-apply-discount-every-n-orders) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/godcraft1924/Data-Structure-Algorithm/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/godcraft1924/Data-Structure-Algorithm/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
@@ -87,6 +88,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0344-reverse-string](https://github.com/godcraft1924/Data-Structure-Algorithm/tree/master/0344-reverse-string) |
 | [0345-reverse-vowels-of-a-string](https://github.com/godcraft1924/Data-Structure-Algorithm/tree/master/0345-reverse-vowels-of-a-string) |
 | [0387-first-unique-character-in-a-string](https://github.com/godcraft1924/Data-Structure-Algorithm/tree/master/0387-first-unique-character-in-a-string) |
+| [0389-find-the-difference](https://github.com/godcraft1924/Data-Structure-Algorithm/tree/master/0389-find-the-difference) |
 | [0412-fizz-buzz](https://github.com/godcraft1924/Data-Structure-Algorithm/tree/master/0412-fizz-buzz) |
 | [0678-valid-parenthesis-string](https://github.com/godcraft1924/Data-Structure-Algorithm/tree/master/0678-valid-parenthesis-string) |
 | [0796-rotate-string](https://github.com/godcraft1924/Data-Structure-Algorithm/tree/master/0796-rotate-string) |
@@ -290,6 +292,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0287-find-the-duplicate-number](https://github.com/godcraft1924/Data-Structure-Algorithm/tree/master/0287-find-the-duplicate-number) |
 | [0338-counting-bits](https://github.com/godcraft1924/Data-Structure-Algorithm/tree/master/0338-counting-bits) |
 | [0342-power-of-four](https://github.com/godcraft1924/Data-Structure-Algorithm/tree/master/0342-power-of-four) |
+| [0389-find-the-difference](https://github.com/godcraft1924/Data-Structure-Algorithm/tree/master/0389-find-the-difference) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/godcraft1924/Data-Structure-Algorithm/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [3158-find-the-xor-of-numbers-which-appear-twice](https://github.com/godcraft1924/Data-Structure-Algorithm/tree/master/3158-find-the-xor-of-numbers-which-appear-twice) |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/godcraft1924/Data-Structure-Algorithm/tree/master/3644-maximum-k-to-sort-a-permutation) |
@@ -326,6 +329,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0049-group-anagrams](https://github.com/godcraft1924/Data-Structure-Algorithm/tree/master/0049-group-anagrams) |
 | [0075-sort-colors](https://github.com/godcraft1924/Data-Structure-Algorithm/tree/master/0075-sort-colors) |
 | [0242-valid-anagram](https://github.com/godcraft1924/Data-Structure-Algorithm/tree/master/0242-valid-anagram) |
+| [0389-find-the-difference](https://github.com/godcraft1924/Data-Structure-Algorithm/tree/master/0389-find-the-difference) |
 | [0905-sort-array-by-parity](https://github.com/godcraft1924/Data-Structure-Algorithm/tree/master/0905-sort-array-by-parity) |
 | [0922-sort-array-by-parity-ii](https://github.com/godcraft1924/Data-Structure-Algorithm/tree/master/0922-sort-array-by-parity-ii) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/godcraft1924/Data-Structure-Algorithm/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
