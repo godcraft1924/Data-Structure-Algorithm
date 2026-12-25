@@ -55,6 +55,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0412-fizz-buzz](https://github.com/godcraft1924/Data-Structure-Algorithm/tree/master/0412-fizz-buzz) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/godcraft1924/Data-Structure-Algorithm/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0509-fibonacci-number](https://github.com/godcraft1924/Data-Structure-Algorithm/tree/master/0509-fibonacci-number) |
+| [0672-bulb-switcher-ii](https://github.com/godcraft1924/Data-Structure-Algorithm/tree/master/0672-bulb-switcher-ii) |
 | [0836-rectangle-overlap](https://github.com/godcraft1924/Data-Structure-Algorithm/tree/master/0836-rectangle-overlap) |
 | [1201-ugly-number-iii](https://github.com/godcraft1924/Data-Structure-Algorithm/tree/master/1201-ugly-number-iii) |
 | [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/godcraft1924/Data-Structure-Algorithm/tree/master/1290-convert-binary-number-in-a-linked-list-to-integer) |
@@ -315,6 +316,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0338-counting-bits](https://github.com/godcraft1924/Data-Structure-Algorithm/tree/master/0338-counting-bits) |
 | [0342-power-of-four](https://github.com/godcraft1924/Data-Structure-Algorithm/tree/master/0342-power-of-four) |
 | [0389-find-the-difference](https://github.com/godcraft1924/Data-Structure-Algorithm/tree/master/0389-find-the-difference) |
+| [0672-bulb-switcher-ii](https://github.com/godcraft1924/Data-Structure-Algorithm/tree/master/0672-bulb-switcher-ii) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/godcraft1924/Data-Structure-Algorithm/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [3158-find-the-xor-of-numbers-which-appear-twice](https://github.com/godcraft1924/Data-Structure-Algorithm/tree/master/3158-find-the-xor-of-numbers-which-appear-twice) |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/godcraft1924/Data-Structure-Algorithm/tree/master/3644-maximum-k-to-sort-a-permutation) |
@@ -527,6 +529,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0301-remove-invalid-parentheses](https://github.com/godcraft1924/Data-Structure-Algorithm/tree/master/0301-remove-invalid-parentheses) |
+| [0672-bulb-switcher-ii](https://github.com/godcraft1924/Data-Structure-Algorithm/tree/master/0672-bulb-switcher-ii) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/godcraft1924/Data-Structure-Algorithm/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1254-number-of-closed-islands](https://github.com/godcraft1924/Data-Structure-Algorithm/tree/master/1254-number-of-closed-islands) |
 | [1992-find-all-groups-of-farmland](https://github.com/godcraft1924/Data-Structure-Algorithm/tree/master/1992-find-all-groups-of-farmland) |
@@ -556,6 +559,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Depth-First Search
 |  |
 | ------- |
+| [0672-bulb-switcher-ii](https://github.com/godcraft1924/Data-Structure-Algorithm/tree/master/0672-bulb-switcher-ii) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/godcraft1924/Data-Structure-Algorithm/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1254-number-of-closed-islands](https://github.com/godcraft1924/Data-Structure-Algorithm/tree/master/1254-number-of-closed-islands) |
 | [1992-find-all-groups-of-farmland](https://github.com/godcraft1924/Data-Structure-Algorithm/tree/master/1992-find-all-groups-of-farmland) |
