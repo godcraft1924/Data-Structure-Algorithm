@@ -74,6 +74,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/godcraft1924/Data-Structure-Algorithm/tree/master/3789-minimum-cost-to-acquire-required-items) |
 | [3870-count-commas-in-range](https://github.com/godcraft1924/Data-Structure-Algorithm/tree/master/3870-count-commas-in-range) |
 | [3871-count-commas-in-range-ii](https://github.com/godcraft1924/Data-Structure-Algorithm/tree/master/3871-count-commas-in-range-ii) |
+| [3894-traffic-signal-color](https://github.com/godcraft1924/Data-Structure-Algorithm/tree/master/3894-traffic-signal-color) |
 ## String
 |  |
 | ------- |
@@ -121,6 +122,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/godcraft1924/Data-Structure-Algorithm/tree/master/3841-palindromic-path-queries-in-a-tree) |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/godcraft1924/Data-Structure-Algorithm/tree/master/3863-minimum-operations-to-sort-a-string) |
 | [3884-first-matching-character-from-both-ends](https://github.com/godcraft1924/Data-Structure-Algorithm/tree/master/3884-first-matching-character-from-both-ends) |
+| [3894-traffic-signal-color](https://github.com/godcraft1924/Data-Structure-Algorithm/tree/master/3894-traffic-signal-color) |
 | [3983-subsequence-after-one-replacement](https://github.com/godcraft1924/Data-Structure-Algorithm/tree/master/3983-subsequence-after-one-replacement) |
 ## Array
 |  |
@@ -243,6 +245,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3498-reverse-degree-of-a-string](https://github.com/godcraft1924/Data-Structure-Algorithm/tree/master/3498-reverse-degree-of-a-string) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/godcraft1924/Data-Structure-Algorithm/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3842-toggle-light-bulbs](https://github.com/godcraft1924/Data-Structure-Algorithm/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/godcraft1924/Data-Structure-Algorithm/tree/master/3894-traffic-signal-color) |
 ## Linked List
 |  |
 | ------- |
