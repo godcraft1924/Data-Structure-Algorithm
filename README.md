@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0013-roman-to-integer](https://github.com/godcraft1924/Data-Structure-Algorithm/tree/master/0013-roman-to-integer) |
 | [0036-valid-sudoku](https://github.com/godcraft1924/Data-Structure-Algorithm/tree/master/0036-valid-sudoku) |
 | [0037-sudoku-solver](https://github.com/godcraft1924/Data-Structure-Algorithm/tree/master/0037-sudoku-solver) |
+| [0041-first-missing-positive](https://github.com/godcraft1924/Data-Structure-Algorithm/tree/master/0041-first-missing-positive) |
 | [0049-group-anagrams](https://github.com/godcraft1924/Data-Structure-Algorithm/tree/master/0049-group-anagrams) |
 | [0128-longest-consecutive-sequence](https://github.com/godcraft1924/Data-Structure-Algorithm/tree/master/0128-longest-consecutive-sequence) |
 | [0141-linked-list-cycle](https://github.com/godcraft1924/Data-Structure-Algorithm/tree/master/0141-linked-list-cycle) |
@@ -144,6 +145,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0036-valid-sudoku](https://github.com/godcraft1924/Data-Structure-Algorithm/tree/master/0036-valid-sudoku) |
 | [0037-sudoku-solver](https://github.com/godcraft1924/Data-Structure-Algorithm/tree/master/0037-sudoku-solver) |
 | [0039-combination-sum](https://github.com/godcraft1924/Data-Structure-Algorithm/tree/master/0039-combination-sum) |
+| [0041-first-missing-positive](https://github.com/godcraft1924/Data-Structure-Algorithm/tree/master/0041-first-missing-positive) |
 | [0046-permutations](https://github.com/godcraft1924/Data-Structure-Algorithm/tree/master/0046-permutations) |
 | [0047-permutations-ii](https://github.com/godcraft1924/Data-Structure-Algorithm/tree/master/0047-permutations-ii) |
 | [0049-group-anagrams](https://github.com/godcraft1924/Data-Structure-Algorithm/tree/master/0049-group-anagrams) |
